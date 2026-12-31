@@ -1,0 +1,21 @@
+/* core.css: fonts, colour tokens and a minimal reset shared by every page (self-hosted fonts, no external requests). */
+@font-face{font-family:"Bricolage Grotesque";src:url("../fonts/bricolage-grotesque-latin-wght-normal.woff2") format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:"Figtree";src:url("../fonts/figtree-latin-wght-normal.woff2") format("woff2");font-weight:300 900;font-display:swap}
+:root{
+  --tide:#E8F0EE; --paper:#FBFDFC; --ink:#10272B; --ink-2:#4A6166; --line:#C9DAD6; --line-2:#DCE8E5;
+  --lagoon:#0B6E6A; --lagoon-d:#084B49; --lagoon-w:#D5EBE6; --lagoon-x:#EEF7F4;
+  --coral:#BE2F26; --coral-w:#FDECEA; --amber:#7A4F00; --amber-w:#FFF3D6; --ok:#0B6E3A; --ok-w:#DDF3E6;
+  --display:"Bricolage Grotesque","Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;
+  --body:"Figtree","Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;
+  --r-sheet:6px; --r-pill:999px; --r-slip:3px;
+}
+*{box-sizing:border-box} html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--tide);color:var(--ink);font:400 1rem/1.55 var(--body);min-height:100vh}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0;letter-spacing:-.02em}
+a{color:var(--lagoon-d)} a:hover{color:var(--lagoon)}
+:focus-visible{outline:3px solid #1B9C97;outline-offset:2px;border-radius:4px}
+button{font:inherit;cursor:pointer}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 12px;border-radius:4px;z-index:99}
+.skip:focus{left:8px}
+

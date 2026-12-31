@@ -1,0 +1,44 @@
+{% extends "shell.html" %}
+{% block title %}How it works{% endblock %}
+{% block content %}
+<main class="page" id="main">
+  <h1>How Nalam works</h1>
+  <p class="lede">Nalam (நலம், “wellbeing”) is the interface for HealthAgent AI: an agent that gives general health information with sources. It is a student prototype, not a medical device.</p>
+  <p class="note"><strong>What it will not do:</strong> diagnose, confirm or rule out a condition, recommend medicines or doses, or replace a healthcare professional. These limits are enforced in code (the validator blocks answers that break them), not only stated here.</p>
+
+  <h2>The eight steps</h2>
+  <div class="scroll-x"><table class="plain">
+    <tr><th>Step</th><th>What happens</th><th>Type of logic</th></tr>
+    <tr><td>Understand</td><td>Finds symptoms, how long, how strong, and context you wrote.</td><td>Transformer NER model when available, plus rules</td></tr>
+    <tr><td>Check warning signs</td><td>Screens for emergency and urgent phrases before anything else.</td><td>Fixed, inspectable rules (below)</td></tr>
+    <tr><td>Missing details / follow-up</td><td>Asks at most {{ cfg['MAX_FOLLOWUPS'] }} questions, one at a time, never the same one twice.</td><td>Rules</td></tr>
+    <tr><td>Retrieve</td><td>Finds matching pages in a small library of public health sources.</td><td>Sentence-transformer embeddings with FAISS, or TF-IDF fallback</td></tr>
+    <tr><td>Draft</td><td>Assembles an answer only from retrieved sentences, each with a citation.</td><td>Template assembly, no free-text generation</td></tr>
+    <tr><td>Validate</td><td>A separate layer checks for diagnosis, prescriptions, certainty, reassurance, citations and grounding. It can block the answer.</td><td>Rules</td></tr>
+    <tr><td>Present</td><td>Shows the answer, sources, safety result and the steps taken.</td><td>Interface</td></tr>
+  </table></div>
+
+  <h2>Engine in use right now</h2>
+  <div class="scroll-x"><table class="plain">
+    <tr><th>Component</th><th>Running as</th><th>Configured model</th><th>Note</th></tr>
+    {% for key in ('nlp', 'retrieval') %}{% set s = status[key] %}
+    <tr><td>{{ s.component }}</td><td>{{ s.backend }}</td><td><code>{{ s.configured_model_id }}</code></td>
+      <td>{% if s.loaded %}Model loaded.{% else %}Fallback active. {{ s.error or '' }}{% endif %}</td></tr>
+    {% endfor %}
+  </table></div>
+  <p>Models are used only where they fit. The NER model tags spans in your text. The embedding model measures similarity between your words and library pages. Neither one decides urgency, diagnoses, or writes the answer. Neither model has been clinically validated for this use. Check each model’s licence on its Hugging Face page before deploying.</p>
+
+  <h2>Knowledge library</h2>
+  <p>{{ status.retrieval.documents }} pages from MedlinePlus and the NHS website. Each entry is a short paraphrase written by the project, linked to the official page. Until a reviewer compares each paraphrase with its page, entries are marked as unverified. Always read the linked source.</p>
+
+  <h2>Warning-sign rules</h2>
+  <p>This screen over-flags on purpose, and it is not a validated triage tool. It cannot rule out an emergency. Every rule is listed so it can be reviewed.</p>
+  {% for r in rules %}
+  <details class="rule">
+    <summary>{{ r.label|capitalize }} <small>({{ r.id }}, {{ r.tier }})</small></summary>
+    <p>{{ r.rationale }}</p>
+    {% for grp in r.all_of %}<p><small>{{ 'Needs one of:' if loop.first else 'and one of:' }}</small></p><pre>{{ grp|join('\n') }}</pre>{% endfor %}
+  </details>
+  {% endfor %}
+</main>
+{% endblock %}

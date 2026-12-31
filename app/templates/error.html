@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Error {{ code }}{% endblock %}
+{% block body %}
+<main class="page err-page" id="main">
+  {% include "_brand.html" %}
+  <h1 class="mt-l">{{ 'Page not found' if code == 404 else 'That did not work' }}</h1>
+  <p class="lede">{{ message }}</p>
+  <p><a class="btn" href="{{ url_for('main.home') }}">Back to Nalam</a></p>
+</main>
+{% endblock %}

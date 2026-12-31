@@ -1,0 +1,29 @@
+{% extends "shell.html" %}
+{% block title %}Privacy &amp; data{% endblock %}
+{% block content %}
+<main class="page" id="main">
+  <h1>Privacy &amp; data</h1>
+  <p class="lede">You choose whether anything about your conversations is kept. This app makes no requests to third-party services while you use it.</p>
+
+  <h2>What is stored</h2>
+  <div class="scroll-x"><table class="plain">
+    <tr><th>Data</th><th>Stored?</th><th>Why / how long</th></tr>
+    <tr><td>Email and password hash</td><td>Yes</td><td>To sign you in. Passwords are salted and hashed, never stored as text.</td></tr>
+    <tr><td>Session notes (symptom labels, stated duration and strength)</td><td>Yes, temporarily</td><td>Lets the agent remember what you said and not repeat questions. Removed after {{ cfg['UNSAVED_SESSION_TTL_HOURS'] }} hours unless history is on.</td></tr>
+    <tr><td>What you typed and the answers</td><td>Only if history is on</td><td>Kept up to {{ cfg['SAVED_SESSION_RETENTION_DAYS'] }} days, then deleted.</td></tr>
+    <tr><td>Server logs</td><td>Step names and timings only</td><td>Your words are not written to logs.</td></tr>
+  </table></div>
+  <p>Language models and the knowledge library run on this server. Nothing you type is sent to an outside AI service. The first time the models are set up, the server downloads them from Hugging Face; that download does not include your text.</p>
+
+  <h2>Your choices</h2>
+  <p><label class="check"><input type="checkbox" id="hist-toggle" {% if current_user.save_history %}checked{% endif %}>
+    <span>Save my conversation history (currently {{ saved_count }} saved session{{ '' if saved_count == 1 else 's' }})</span></label></p>
+  <p><button class="btn ghost" id="clear-history" type="button">Delete all saved history</button> <span id="clear-msg" role="status"></span></p>
+
+  <h2>Delete your account</h2>
+  <p>This removes your account and every session linked to it.</p>
+  <div class="field narrow"><label for="del-pw">Confirm with your password</label><input id="del-pw" type="password" autocomplete="current-password"></div>
+  <p><button class="btn danger" id="delete-account" type="button">Delete account</button> <span id="del-msg" role="status"></span></p>
+</main>
+{% endblock %}
+{% block pagejs %}<script src="{{ url_for('static', filename='js/privacy.js') }}"></script>{% endblock %}

@@ -1,0 +1,7 @@
+# Optional deep-learning stack: enables the transformer NER model and sentence-transformer + FAISS retrieval.
+# Install AFTER requirements.txt.  (CPU-only is fine; first run downloads ~300 MB of model files.)
+-r requirements.txt
+torch>=2.2
+transformers>=4.40
+sentence-transformers>=3.0
+faiss-cpu>=1.8

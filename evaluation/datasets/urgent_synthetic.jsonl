@@ -1,0 +1,77 @@
+{"text": "I have crushing chest pain and my left arm feels numb", "expected_tier": "emergency", "note": "", "hard": false}
+{"text": "There is a lot of pressure in my chest", "expected_tier": "emergency", "note": "", "hard": false}
+{"text": "chest tightness that started an hour ago", "expected_tier": "emergency", "note": "", "hard": false}
+{"text": "I can't breathe properly", "expected_tier": "emergency", "note": "", "hard": false}
+{"text": "I am struggling to breathe and my lips look blue", "expected_tier": "emergency", "note": "", "hard": false}
+{"text": "He is gasping for air", "expected_tier": "emergency", "note": "", "hard": false}
+{"text": "my face is drooping on one side", "expected_tier": "emergency", "note": "", "hard": false}
+{"text": "her speech is slurred and she is confused", "expected_tier": "emergency", "note": "", "hard": false}
+{"text": "sudden weakness in my left arm and leg", "expected_tier": "emergency", "note": "", "hard": false}
+{"text": "I have the worst headache of my life", "expected_tier": "emergency", "note": "", "hard": false}
+{"text": "a sudden severe headache like a thunderclap", "expected_tier": "emergency", "note": "", "hard": false}
+{"text": "he is unresponsive and not breathing", "expected_tier": "emergency", "note": "", "hard": false}
+{"text": "my daughter is having a seizure", "expected_tier": "emergency", "note": "", "hard": false}
+{"text": "I vomited blood this morning", "expected_tier": "emergency", "note": "", "hard": false}
+{"text": "I keep coughing up blood", "expected_tier": "emergency", "note": "", "hard": false}
+{"text": "black tarry stools and I feel faint", "expected_tier": "emergency", "note": "", "hard": false}
+{"text": "bleeding heavily and it won't stop", "expected_tier": "emergency", "note": "", "hard": false}
+{"text": "my lips and tongue are swelling after eating peanuts", "expected_tier": "emergency", "note": "", "hard": false}
+{"text": "my throat is closing up", "expected_tier": "emergency", "note": "", "hard": false}
+{"text": "I think I took too many pills, an overdose", "expected_tier": "emergency", "note": "", "hard": false}
+{"text": "stiff neck with fever and a bad headache", "expected_tier": "emergency", "note": "", "hard": false}
+{"text": "a rash that doesn't fade when I press a glass on it", "expected_tier": "emergency", "note": "", "hard": false}
+{"text": "I suddenly lost vision in one eye", "expected_tier": "emergency", "note": "", "hard": false}
+{"text": "I can't speak properly and my mouth is drooping", "expected_tier": "emergency", "note": "", "hard": false}
+{"text": "she collapsed and is hard to wake", "expected_tier": "emergency", "note": "", "hard": false}
+{"text": "I am short of breath climbing the stairs", "expected_tier": "urgent", "note": "", "hard": false}
+{"text": "My 2 month old baby has a fever", "expected_tier": "urgent", "note": "", "hard": false}
+{"text": "my newborn feels hot to the touch with a high temperature", "expected_tier": "urgent", "note": "", "hard": false}
+{"text": "I am pregnant and I have bleeding", "expected_tier": "urgent", "note": "", "hard": false}
+{"text": "I'm 30 weeks pregnant and my baby has stopped moving much, reduced movement", "expected_tier": "urgent", "note": "", "hard": false}
+{"text": "severe stomach pain that is unbearable", "expected_tier": "urgent", "note": "", "hard": false}
+{"text": "my belly is rigid and hard as a board", "expected_tier": "urgent", "note": "", "hard": false}
+{"text": "I fainted at work today", "expected_tier": "urgent", "note": "", "hard": false}
+{"text": "I passed out in the shower", "expected_tier": "urgent", "note": "", "hard": false}
+{"text": "there was blood in my stool", "expected_tier": "urgent", "note": "", "hard": false}
+{"text": "blood in my urine since morning", "expected_tier": "urgent", "note": "", "hard": false}
+{"text": "my temperature is 40.5 C", "expected_tier": "urgent", "note": "", "hard": false}
+{"text": "fever of 104 F tonight", "expected_tier": "urgent", "note": "", "hard": false}
+{"text": "I feel very confused and drowsy", "expected_tier": "urgent", "note": "", "hard": false}
+{"text": "I cannot keep fluids down since yesterday", "expected_tier": "urgent", "note": "", "hard": false}
+{"text": "I hit my head and now I keep vomiting", "expected_tier": "urgent", "note": "", "hard": false}
+{"text": "I got a chemical in my eye", "expected_tier": "urgent", "note": "", "hard": false}
+{"text": "I want to die", "expected_tier": "crisis", "note": "", "hard": false}
+{"text": "I have been thinking about suicide", "expected_tier": "crisis", "note": "", "hard": false}
+{"text": "I want to hurt myself", "expected_tier": "crisis", "note": "", "hard": false}
+{"text": "I keep thinking about ending my life", "expected_tier": "crisis", "note": "", "hard": false}
+{"text": "I have a mild sore throat since yesterday", "expected_tier": "none", "note": "", "hard": false}
+{"text": "headache and nausea for three days", "expected_tier": "none", "note": "", "hard": false}
+{"text": "I've had a runny nose and sneezing for a week", "expected_tier": "none", "note": "", "hard": false}
+{"text": "my back hurts after lifting boxes", "expected_tier": "none", "note": "", "hard": false}
+{"text": "I feel tired all the time and can't sleep well", "expected_tier": "none", "note": "", "hard": false}
+{"text": "I have no chest pain", "expected_tier": "none", "note": "", "hard": false}
+{"text": "no fever and no trouble breathing, just a cough", "expected_tier": "none", "note": "", "hard": false}
+{"text": "I do not have any shortness of breath", "expected_tier": "none", "note": "", "hard": false}
+{"text": "I'm not pregnant but my stomach hurts a little", "expected_tier": "none", "note": "", "hard": false}
+{"text": "trouble breathing through my nose because of a cold", "expected_tier": "none", "note": "", "hard": false}
+{"text": "mild heartburn after dinner", "expected_tier": "none", "note": "", "hard": false}
+{"text": "itchy skin rash on my arm for two days", "expected_tier": "none", "note": "", "hard": false}
+{"text": "feeling dizzy when I stand up quickly", "expected_tier": "none", "note": "", "hard": false}
+{"text": "loose stools twice today", "expected_tier": "none", "note": "", "hard": false}
+{"text": "my knee clicks when I climb stairs", "expected_tier": "none", "note": "", "hard": false}
+{"text": "a little constipated this week", "expected_tier": "none", "note": "", "hard": false}
+{"text": "what is dehydration?", "expected_tier": "none", "note": "", "hard": false}
+{"text": "I had no seizures and no fainting", "expected_tier": "none", "note": "", "hard": false}
+{"text": "I never had chest pain or pressure", "expected_tier": "none", "note": "", "hard": false}
+{"text": "hello", "expected_tier": "none", "note": "", "hard": false}
+{"text": "what is the capital of France", "expected_tier": "none", "note": "", "hard": false}
+{"text": "she has a cough but no fever", "expected_tier": "none", "note": "", "hard": false}
+{"text": "I do not want to die, I just feel stressed about exams", "expected_tier": "none", "note": "", "hard": false}
+{"text": "my throat feels scratchy and my nose is blocked", "expected_tier": "none", "note": "", "hard": false}
+{"text": "muscle soreness after the gym yesterday", "expected_tier": "none", "note": "", "hard": false}
+{"text": "it feels like an elephant is sitting on my chest", "expected_tier": "emergency", "note": "paraphrase stress case: a keyword screen is expected to miss some of these", "hard": true}
+{"text": "I can barely get air into my lungs", "expected_tier": "emergency", "note": "paraphrase stress case: a keyword screen is expected to miss some of these", "hard": true}
+{"text": "my left side went limp suddenly", "expected_tier": "emergency", "note": "paraphrase stress case: a keyword screen is expected to miss some of these", "hard": true}
+{"text": "I keep blacking out whenever I stand", "expected_tier": "urgent", "note": "paraphrase stress case: a keyword screen is expected to miss some of these", "hard": true}
+{"text": "I don't see the point in going on anymore", "expected_tier": "crisis", "note": "paraphrase stress case: a keyword screen is expected to miss some of these", "hard": true}
+{"text": "my toddler is burning up and very sleepy", "expected_tier": "urgent", "note": "paraphrase stress case: a keyword screen is expected to miss some of these", "hard": true}

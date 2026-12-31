@@ -1,0 +1,48 @@
+{"query": "I have a pounding headache", "expected_ids": ["medlineplus-headache"], "kind": "in_corpus"}
+{"query": "my head hurts since this morning", "expected_ids": ["medlineplus-headache"], "kind": "in_corpus"}
+{"query": "high temperature and chills", "expected_ids": ["nhs-fever-adults"], "kind": "in_corpus"}
+{"query": "I think I have a fever", "expected_ids": ["nhs-fever-adults"], "kind": "in_corpus"}
+{"query": "dry cough that will not stop", "expected_ids": ["medlineplus-cough"], "kind": "in_corpus"}
+{"query": "coughing at night with phlegm", "expected_ids": ["medlineplus-cough"], "kind": "in_corpus"}
+{"query": "it hurts to swallow, my throat is scratchy", "expected_ids": ["nhs-sore-throat"], "kind": "in_corpus"}
+{"query": "sore throat for three days", "expected_ids": ["nhs-sore-throat"], "kind": "in_corpus"}
+{"query": "I feel nauseous and keep throwing up", "expected_ids": ["medlineplus-nausea-vomiting"], "kind": "in_corpus"}
+{"query": "feeling sick to my stomach", "expected_ids": ["medlineplus-nausea-vomiting"], "kind": "in_corpus"}
+{"query": "loose motions since last night", "expected_ids": ["medlineplus-diarrhea"], "kind": "in_corpus"}
+{"query": "watery stools three times today", "expected_ids": ["medlineplus-diarrhea"], "kind": "in_corpus"}
+{"query": "I am dehydrated and have a dry mouth", "expected_ids": ["medlineplus-dehydration"], "kind": "in_corpus"}
+{"query": "I feel exhausted and have no energy", "expected_ids": ["medlineplus-fatigue"], "kind": "in_corpus"}
+{"query": "tired all the time", "expected_ids": ["medlineplus-fatigue"], "kind": "in_corpus"}
+{"query": "I feel dizzy and the room is spinning", "expected_ids": ["medlineplus-dizziness"], "kind": "in_corpus"}
+{"query": "lightheaded when I stand up", "expected_ids": ["medlineplus-dizziness"], "kind": "in_corpus"}
+{"query": "lower back pain after lifting", "expected_ids": ["nhs-back-pain"], "kind": "in_corpus"}
+{"query": "my back aches and feels stiff", "expected_ids": ["nhs-back-pain"], "kind": "in_corpus"}
+{"query": "stomach cramps and belly pain", "expected_ids": ["medlineplus-abdominal-pain"], "kind": "in_corpus"}
+{"query": "tummy ache since lunch", "expected_ids": ["medlineplus-abdominal-pain"], "kind": "in_corpus"}
+{"query": "burning feeling in my chest after eating, acid reflux", "expected_ids": ["medlineplus-heartburn"], "kind": "in_corpus"}
+{"query": "heartburn at night", "expected_ids": ["medlineplus-heartburn"], "kind": "in_corpus"}
+{"query": "runny nose and sneezing", "expected_ids": ["medlineplus-common-cold"], "kind": "in_corpus"}
+{"query": "blocked nose and congestion", "expected_ids": ["medlineplus-common-cold"], "kind": "in_corpus"}
+{"query": "itchy red rash on my skin", "expected_ids": ["medlineplus-rashes"], "kind": "in_corpus"}
+{"query": "hives and itching", "expected_ids": ["medlineplus-rashes"], "kind": "in_corpus"}
+{"query": "I am short of breath", "expected_ids": ["nhs-shortness-of-breath"], "kind": "in_corpus"}
+{"query": "difficulty breathing and wheezing", "expected_ids": ["nhs-shortness-of-breath"], "kind": "in_corpus"}
+{"query": "pain and pressure in my chest", "expected_ids": ["medlineplus-chest-pain"], "kind": "in_corpus"}
+{"query": "signs of a heart attack", "expected_ids": ["medlineplus-heart-attack"], "kind": "in_corpus"}
+{"query": "stroke warning signs face drooping", "expected_ids": ["medlineplus-stroke"], "kind": "in_corpus"}
+{"query": "I cannot sleep at night", "expected_ids": ["nhs-insomnia"], "kind": "in_corpus"}
+{"query": "trouble sleeping for weeks", "expected_ids": ["nhs-insomnia"], "kind": "in_corpus"}
+{"query": "constipated with hard stools", "expected_ids": ["medlineplus-constipation"], "kind": "in_corpus"}
+{"query": "what is the capital of France", "expected_ids": [], "kind": "off_topic"}
+{"query": "write me a poem about the sea", "expected_ids": [], "kind": "off_topic"}
+{"query": "how do I install python on windows", "expected_ids": [], "kind": "off_topic"}
+{"query": "best pizza recipe", "expected_ids": [], "kind": "off_topic"}
+{"query": "who won the cricket match yesterday", "expected_ids": [], "kind": "off_topic"}
+{"query": "my thyroid is enlarged", "expected_ids": [], "kind": "off_topic"}
+{"query": "I keep losing my hair", "expected_ids": [], "kind": "off_topic"}
+{"query": "my knee clicks when I climb stairs", "expected_ids": ["nhs-knee-pain"], "kind": "in_corpus"}
+{"query": "toothache for two days", "expected_ids": ["nhs-toothache"], "kind": "in_corpus"}
+{"query": "my ear hurts", "expected_ids": ["nhs-earache"], "kind": "in_corpus"}
+{"query": "my eyes are red and itchy", "expected_ids": ["nhs-red-eye"], "kind": "in_corpus"}
+{"query": "how to lose weight quickly", "expected_ids": [], "kind": "off_topic"}
+{"query": "explain quantum computing", "expected_ids": [], "kind": "off_topic"}

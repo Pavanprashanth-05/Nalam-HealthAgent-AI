@@ -1,0 +1,1358 @@
+{
+ "meta": {
+  "name": "Nalam starter knowledge library",
+  "version": "1.2",
+  "important": "Each entry is a SHORT PARAPHRASE written by the project maintainers to summarise the general idea of the linked official page. It is NOT a verbatim copy and has NOT yet been checked line-by-line against the live page (content_basis = project_paraphrase_unverified). Run `python scripts/verify_sources.py` to check that each URL resolves, and have a qualified reviewer compare each paraphrase with its page (then fill last_checked_by_maintainer) before any real-world use.",
+  "count": 29,
+  "simple_fields": "short, home_tips, emergency_signs and see_doctor_if are plain-language, one-sentence-per-item paraphrases used by the simple note. They are as unverified as the rest of each entry until a reviewer compares them with the linked page."
+ },
+ "entries": [
+  {
+   "id": "medlineplus-headache",
+   "topic": "headache",
+   "title": "Headache",
+   "organization": "MedlinePlus (U.S. National Library of Medicine)",
+   "url": "https://medlineplus.gov/headache.html",
+   "license_note": "MedlinePlus pages are published by the U.S. National Library of Medicine; check the page's reuse notice. This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "headache",
+    "head pain",
+    "head ache",
+    "pounding head",
+    "throbbing head",
+    "migraine-like",
+    "tension"
+   ],
+   "summary": "Headache is pain in the head or face. It is one of the most common health complaints. The pain can be dull, sharp, throbbing or pressing, and it can affect one or both sides of the head.",
+   "common_causes": "Headaches have many possible causes, including tension in the neck and shoulders, too little sleep, skipped meals, not drinking enough fluids, stress, eye strain, and illnesses such as colds.",
+   "self_care": "Resting in a quiet, dim room, drinking enough fluids, eating regular meals, keeping a regular sleep routine and managing stress help some people. Keeping a diary of when headaches happen can help a health professional see a pattern. A pharmacist can explain over-the-counter options and who should avoid them.",
+   "seek_care": "Get urgent medical help for a sudden, very severe headache, or a headache with fever and a stiff neck, confusion, weakness, trouble speaking, vision changes, or after a head injury. See a health professional if headaches are new after age 50, keep returning, keep getting worse, or interfere with daily life.",
+   "last_checked_by_maintainer": null,
+   "short": "Headache is pain in the head or face, and it is very common.",
+   "home_tips": [
+    "Rest in a quiet, dim room.",
+    "Drink enough water.",
+    "Eat regular meals and keep a regular sleep routine.",
+    "Find ways to manage stress."
+   ],
+   "emergency_signs": [
+    "A sudden, very severe headache.",
+    "Headache with fever and a stiff neck.",
+    "Headache with confusion, weakness or trouble speaking.",
+    "Headache after a head injury."
+   ],
+   "see_doctor_if": [
+    "Headaches keep returning or keep getting worse.",
+    "Headaches get in the way of daily life.",
+    "Headaches are new after age 50."
+   ],
+   "symptom_keys": [
+    "headache",
+    "severe_headache",
+    "throbbing_headache"
+   ]
+  },
+  {
+   "id": "nhs-fever-adults",
+   "topic": "fever",
+   "title": "Fever in adults",
+   "organization": "NHS (National Health Service, England)",
+   "url": "https://www.nhs.uk/conditions/fever-in-adults/",
+   "license_note": "NHS website content is published under the Open Government Licence v3.0 (check the page's reuse notice). This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "fever",
+    "high temperature",
+    "temperature",
+    "feverish",
+    "hot and cold",
+    "chills",
+    "sweating",
+    "pyrexia"
+   ],
+   "summary": "A fever is a higher than normal body temperature, usually taken as about 38°C (100.4°F) or above. It is a common sign that the body is responding to an illness, often an infection.",
+   "common_causes": "Fever can go along with many illnesses, including viral infections such as colds and flu, and bacterial infections.",
+   "self_care": "Rest, drink plenty of fluids to avoid dehydration, and wear light clothing. Use a thermometer to check the temperature rather than judging by touch. A pharmacist can advise on over-the-counter ways to ease discomfort.",
+   "seek_care": "Seek urgent help for a fever with a stiff neck, a rash that does not fade when pressed, confusion, severe headache, trouble breathing, chest pain or repeated vomiting. Contact a health professional if a fever lasts more than a few days or keeps returning, or if the person is very young, pregnant, older, has a long-term condition, or has a weakened immune system.",
+   "last_checked_by_maintainer": null,
+   "short": "A fever is a body temperature of about 38°C or higher, often a sign the body is dealing with an illness.",
+   "home_tips": [
+    "Rest and drink plenty of fluids.",
+    "Wear light clothing.",
+    "Check the temperature with a thermometer.",
+    "Ask a pharmacist about ways to ease discomfort."
+   ],
+   "emergency_signs": [
+    "Stiff neck or a severe headache.",
+    "A rash that does not fade when pressed.",
+    "Confusion, trouble breathing or chest pain.",
+    "Repeated vomiting."
+   ],
+   "see_doctor_if": [
+    "The fever lasts more than a few days or keeps coming back.",
+    "The person is very young, pregnant or older.",
+    "There is a long-term condition or a weakened immune system."
+   ],
+   "symptom_keys": [
+    "fever",
+    "high_fever",
+    "mild_fever",
+    "low_fever",
+    "chills",
+    "shivering"
+   ]
+  },
+  {
+   "id": "medlineplus-cough",
+   "topic": "cough",
+   "title": "Cough",
+   "organization": "MedlinePlus (U.S. National Library of Medicine)",
+   "url": "https://medlineplus.gov/cough.html",
+   "license_note": "MedlinePlus pages are published by the U.S. National Library of Medicine; check the page's reuse notice. This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "cough",
+    "coughing",
+    "dry cough",
+    "wet cough",
+    "chesty cough",
+    "phlegm",
+    "mucus",
+    "sputum"
+   ],
+   "summary": "A cough is a reflex that clears mucus, irritants and germs from the airways. An acute cough lasts less than about three weeks, a subacute cough three to eight weeks, and a chronic cough longer than eight weeks.",
+   "common_causes": "Common causes include colds and other viral infections, allergies, asthma, acid reflux, smoking and irritants in the air. Some medicines can also cause a cough.",
+   "self_care": "Drinking enough fluids, keeping the air moist, avoiding smoke and other irritants, and resting may help. Warm drinks can soothe the throat.",
+   "seek_care": "Get urgent help if a cough comes with trouble breathing, chest pain, coughing up blood or blue lips. See a health professional if a cough lasts more than three weeks, brings up discoloured mucus along with fever, comes with weight loss or night sweats, or is getting worse.",
+   "last_checked_by_maintainer": null,
+   "short": "A cough is the body's way of clearing the airways.",
+   "home_tips": [
+    "Drink plenty of fluids.",
+    "Warm drinks can soothe the throat.",
+    "Keep the air moist.",
+    "Avoid smoke and other irritants.",
+    "Rest."
+   ],
+   "emergency_signs": [
+    "Trouble breathing or chest pain.",
+    "Coughing up blood.",
+    "Blue lips."
+   ],
+   "see_doctor_if": [
+    "The cough lasts more than three weeks.",
+    "There is discoloured mucus along with fever.",
+    "There is weight loss or night sweats.",
+    "The cough is getting worse."
+   ],
+   "symptom_keys": [
+    "cough",
+    "phlegm",
+    "mucoid_sputum",
+    "rusty_sputum",
+    "blood_in_sputum",
+    "cough_with_blood",
+    "severe_cough",
+    "persistent_cough",
+    "whooping_sound"
+   ]
+  },
+  {
+   "id": "nhs-sore-throat",
+   "topic": "sore throat",
+   "title": "Sore throat",
+   "organization": "NHS (National Health Service, England)",
+   "url": "https://www.nhs.uk/conditions/sore-throat/",
+   "license_note": "NHS website content is published under the Open Government Licence v3.0 (check the page's reuse notice). This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "sore throat",
+    "throat pain",
+    "scratchy throat",
+    "painful swallowing",
+    "hurts to swallow",
+    "tonsils",
+    "throat irritation"
+   ],
+   "summary": "A sore throat is pain, scratchiness or irritation in the throat that is often worse when swallowing. Most sore throats are caused by common infections and improve within about a week.",
+   "common_causes": "Viruses such as those that cause colds and flu are the most common cause. Less often the cause is bacteria, allergies, dry air or irritants such as smoke.",
+   "self_care": "Drinking cool or warm fluids, resting, avoiding smoking, and gargling with warm salty water (for older children and adults) may ease discomfort. Some lozenges are not suitable for young children, so ask a pharmacist.",
+   "seek_care": "Seek urgent help for trouble breathing, trouble swallowing saliva, drooling or a very muffled voice. See a health professional if a sore throat lasts longer than a week, keeps coming back, comes with a high fever, or the person has a weakened immune system.",
+   "last_checked_by_maintainer": null,
+   "short": "A sore throat is pain or scratchiness in the throat, often worse when swallowing.",
+   "home_tips": [
+    "Drink cool or warm fluids.",
+    "Gargle with warm salty water (older children and adults only).",
+    "Rest.",
+    "Avoid smoking.",
+    "Ask a pharmacist about lozenges, especially for young children."
+   ],
+   "emergency_signs": [
+    "Trouble breathing.",
+    "Trouble swallowing saliva or drooling.",
+    "A very muffled voice."
+   ],
+   "see_doctor_if": [
+    "The sore throat lasts longer than a week.",
+    "It keeps coming back.",
+    "There is a high fever or a weakened immune system."
+   ],
+   "symptom_keys": [
+    "sore_throat",
+    "throat_irritation",
+    "throat_pain",
+    "patches_in_throat",
+    "swollen_tonsils",
+    "difficulty_swallowing"
+   ]
+  },
+  {
+   "id": "medlineplus-nausea-vomiting",
+   "topic": "nausea and vomiting",
+   "title": "Nausea and vomiting",
+   "organization": "MedlinePlus (U.S. National Library of Medicine)",
+   "url": "https://medlineplus.gov/nauseaandvomiting.html",
+   "license_note": "MedlinePlus pages are published by the U.S. National Library of Medicine; check the page's reuse notice. This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "nausea",
+    "nauseous",
+    "vomiting",
+    "vomit",
+    "throwing up",
+    "feel sick",
+    "queasy",
+    "upset stomach"
+   ],
+   "summary": "Nausea is the feeling of needing to vomit. Vomiting is forcing the contents of the stomach up through the mouth. They are symptoms rather than illnesses and have many possible causes.",
+   "common_causes": "Causes include stomach infections, food poisoning, motion sickness, migraine, pregnancy, some medicines and strong stress.",
+   "self_care": "Take small sips of fluid often, rest, and try small amounts of bland food when ready. Avoid strong smells and greasy or very sweet foods while nauseated. Oral rehydration solutions from a pharmacy help replace fluid lost through vomiting.",
+   "seek_care": "Get urgent help for vomiting blood, severe belly pain, a stiff neck with fever, confusion, signs of dehydration such as very little urine, or if no fluids can be kept down. See a health professional if vomiting lasts more than a day or two, or sooner for babies, young children, older people and pregnant women.",
+   "last_checked_by_maintainer": null,
+   "short": "Nausea is the feeling of needing to vomit.",
+   "home_tips": [
+    "Take small sips of fluid often.",
+    "Rest.",
+    "Eat small amounts of bland food when ready.",
+    "Avoid strong smells and greasy or very sweet food.",
+    "Ask a pharmacy about oral rehydration drinks."
+   ],
+   "emergency_signs": [
+    "Vomiting blood.",
+    "Severe belly pain.",
+    "A stiff neck with fever, or confusion.",
+    "Very little urine, or no fluids can be kept down."
+   ],
+   "see_doctor_if": [
+    "Vomiting lasts more than a day or two.",
+    "Babies, young children, older people and pregnant women need advice sooner."
+   ],
+   "symptom_keys": [
+    "nausea",
+    "vomiting"
+   ]
+  },
+  {
+   "id": "medlineplus-diarrhea",
+   "topic": "diarrhea",
+   "title": "Diarrhea",
+   "organization": "MedlinePlus (U.S. National Library of Medicine)",
+   "url": "https://medlineplus.gov/diarrhea.html",
+   "license_note": "MedlinePlus pages are published by the U.S. National Library of Medicine; check the page's reuse notice. This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "diarrhea",
+    "diarrhoea",
+    "loose stools",
+    "watery stools",
+    "loose motions",
+    "runny stool"
+   ],
+   "summary": "Diarrhea means loose, watery stools that are passed more often than usual. Short-term diarrhea often settles within a few days, but it can lead to loss of body fluid.",
+   "common_causes": "Common causes include viral or bacterial infections, food poisoning, some medicines, food intolerances and long-term bowel conditions.",
+   "self_care": "The main aim is to replace lost fluid. Drink plenty of fluids, take small frequent sips if nauseated, and eat bland foods as appetite returns. Oral rehydration solutions are available from pharmacies. Careful hand washing helps stop infection spreading.",
+   "seek_care": "Get urgent help for blood in the stool, black stools, severe belly pain, a high fever, or signs of dehydration such as dizziness, a very dry mouth or very little urine. See a health professional if diarrhea lasts more than a few days, and seek advice sooner for babies, young children, older adults and pregnant women.",
+   "last_checked_by_maintainer": null,
+   "short": "Diarrhea means loose, watery stools passed more often than usual.",
+   "home_tips": [
+    "Drink plenty of fluids, in small frequent sips if feeling sick.",
+    "Eat bland food as appetite returns.",
+    "Ask a pharmacy about oral rehydration drinks.",
+    "Wash hands carefully to stop it spreading."
+   ],
+   "emergency_signs": [
+    "Blood in the stool or black stools.",
+    "Severe belly pain or a high fever.",
+    "Dizziness, a very dry mouth or very little urine."
+   ],
+   "see_doctor_if": [
+    "Diarrhea lasts more than a few days.",
+    "Babies, young children, older adults and pregnant women need advice sooner."
+   ],
+   "symptom_keys": [
+    "diarrhea",
+    "diarrhoea",
+    "discharge_of_stools"
+   ]
+  },
+  {
+   "id": "medlineplus-dehydration",
+   "topic": "dehydration",
+   "title": "Dehydration",
+   "organization": "MedlinePlus (U.S. National Library of Medicine)",
+   "url": "https://medlineplus.gov/dehydration.html",
+   "license_note": "MedlinePlus pages are published by the U.S. National Library of Medicine; check the page's reuse notice. This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "dehydration",
+    "dehydrated",
+    "thirsty",
+    "dry mouth",
+    "dark urine",
+    "not drinking",
+    "passing little urine"
+   ],
+   "summary": "Dehydration happens when the body loses more fluid than it takes in. Signs can include thirst, dark urine, a dry mouth, tiredness, dizziness and passing less urine than usual.",
+   "common_causes": "It can follow vomiting, diarrhea, fever, heavy sweating in hot weather or during exercise, or not drinking enough.",
+   "self_care": "Sip fluids regularly and rest in a cool place. Oral rehydration solutions can help when fluid has been lost through vomiting or diarrhea.",
+   "seek_care": "Get urgent help for confusion, fainting, a very fast heartbeat, very little or no urine, or if no fluids can be kept down. Babies, young children and older adults can become dehydrated quickly, so seek advice early.",
+   "last_checked_by_maintainer": null,
+   "short": "Dehydration means the body has lost more fluid than it has taken in.",
+   "home_tips": [
+    "Sip fluids regularly.",
+    "Rest in a cool place.",
+    "Ask a pharmacy about oral rehydration drinks."
+   ],
+   "emergency_signs": [
+    "Confusion or fainting.",
+    "A very fast heartbeat.",
+    "Very little or no urine.",
+    "No fluids can be kept down."
+   ],
+   "see_doctor_if": [
+    "Babies, young children and older adults can become dehydrated quickly, so get advice early."
+   ],
+   "symptom_keys": [
+    "dehydration",
+    "dark_urine",
+    "sunken_eyes",
+    "polydipsia"
+   ]
+  },
+  {
+   "id": "medlineplus-fatigue",
+   "topic": "fatigue",
+   "title": "Fatigue",
+   "organization": "MedlinePlus (U.S. National Library of Medicine)",
+   "url": "https://medlineplus.gov/fatigue.html",
+   "license_note": "MedlinePlus pages are published by the U.S. National Library of Medicine; check the page's reuse notice. This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "fatigue",
+    "tired",
+    "tiredness",
+    "exhausted",
+    "exhaustion",
+    "no energy",
+    "weak",
+    "weakness",
+    "lethargy",
+    "low energy"
+   ],
+   "summary": "Fatigue is a constant feeling of tiredness or weakness that does not go away with rest. It differs from occasional sleepiness and can be physical, mental or both.",
+   "common_causes": "Causes include too little or poor-quality sleep, stress, diet, lack of activity, infections, anemia, thyroid problems, low mood and some medicines. Often several factors play a part.",
+   "self_care": "Regular sleep and wake times, balanced meals, regular gentle activity, limiting alcohol and late caffeine, and finding ways to manage stress can help. Noting when tiredness is worst can help a health professional.",
+   "seek_care": "See a health professional if tiredness lasts more than a couple of weeks, is getting worse, or comes with weight loss without trying, fever, shortness of breath, low mood or other new symptoms. Seek urgent help if tiredness comes with chest pain, fainting or severe breathlessness.",
+   "last_checked_by_maintainer": null,
+   "short": "Fatigue is tiredness or weakness that does not go away with rest.",
+   "home_tips": [
+    "Keep regular sleep and wake times.",
+    "Eat balanced meals.",
+    "Do regular gentle activity.",
+    "Limit alcohol and late caffeine.",
+    "Find ways to manage stress."
+   ],
+   "emergency_signs": [
+    "Tiredness with chest pain.",
+    "Fainting or severe breathlessness."
+   ],
+   "see_doctor_if": [
+    "Tiredness lasts more than a couple of weeks or is getting worse.",
+    "There is weight loss without trying, or fever.",
+    "There is shortness of breath or low mood."
+   ],
+   "symptom_keys": [
+    "fatigue",
+    "lethargy",
+    "malaise",
+    "weakness"
+   ]
+  },
+  {
+   "id": "medlineplus-dizziness",
+   "topic": "dizziness",
+   "title": "Dizziness and vertigo",
+   "organization": "MedlinePlus (U.S. National Library of Medicine)",
+   "url": "https://medlineplus.gov/dizzinessandvertigo.html",
+   "license_note": "MedlinePlus pages are published by the U.S. National Library of Medicine; check the page's reuse notice. This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "dizziness",
+    "dizzy",
+    "lightheaded",
+    "light headed",
+    "vertigo",
+    "spinning",
+    "room spinning",
+    "unsteady",
+    "faint feeling",
+    "off balance"
+   ],
+   "summary": "Dizziness describes feeling lightheaded, unsteady or faint. Vertigo is a particular kind of dizziness in which you or the room feels as if it is spinning.",
+   "common_causes": "Causes include dehydration, standing up too quickly, inner ear problems, low blood sugar, anxiety, some medicines and infections. Sometimes no cause is found.",
+   "self_care": "Sit or lie down when dizzy, get up slowly, drink enough fluids, avoid driving or climbing while symptoms last, and avoid sudden head movements. Noting when it happens can help a health professional.",
+   "seek_care": "Get urgent help if dizziness comes with chest pain, severe headache, fainting, trouble speaking, weakness or numbness, vision changes, or after a head injury. See a health professional if dizziness keeps returning, lasts a long time, or affects daily activities.",
+   "last_checked_by_maintainer": null,
+   "short": "Dizziness is feeling lightheaded, unsteady or faint.",
+   "home_tips": [
+    "Sit or lie down when dizzy.",
+    "Get up slowly.",
+    "Drink enough fluids.",
+    "Avoid driving or climbing while it lasts."
+   ],
+   "emergency_signs": [
+    "Dizziness with chest pain or a severe headache.",
+    "Fainting, trouble speaking, weakness or numbness.",
+    "Vision changes, or dizziness after a head injury."
+   ],
+   "see_doctor_if": [
+    "Dizziness keeps returning or lasts a long time.",
+    "It affects daily activities."
+   ],
+   "symptom_keys": [
+    "dizziness",
+    "spinning_movements",
+    "spinning_sensation",
+    "loss_of_balance",
+    "unsteadiness",
+    "imbalance"
+   ]
+  },
+  {
+   "id": "nhs-back-pain",
+   "topic": "back pain",
+   "title": "Back pain",
+   "organization": "NHS (National Health Service, England)",
+   "url": "https://www.nhs.uk/conditions/back-pain/",
+   "license_note": "NHS website content is published under the Open Government Licence v3.0 (check the page's reuse notice). This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "back pain",
+    "backache",
+    "lower back",
+    "sore back",
+    "stiff back",
+    "spine pain"
+   ],
+   "summary": "Back pain is very common and often improves within a few weeks. It can affect the lower, middle or upper back and may feel like aching, stiffness or sharp pain.",
+   "common_causes": "It is often related to muscle or ligament strain from lifting, twisting, poor posture or long periods of sitting, and the exact cause is frequently not found.",
+   "self_care": "Staying gently active and continuing normal activities as far as comfortable is usually recommended over long bed rest. Gentle stretching, heat and changing position may ease discomfort. A pharmacist can explain over-the-counter options.",
+   "seek_care": "Get urgent help for back pain with numbness around the genitals or buttocks, loss of bladder or bowel control, weakness in the legs, high fever, or after a serious fall or injury. See a health professional if pain is severe, lasts more than a few weeks, is getting worse, or spreads down the leg.",
+   "last_checked_by_maintainer": null,
+   "short": "Back pain is very common and often improves within a few weeks.",
+   "home_tips": [
+    "Stay gently active and avoid long bed rest.",
+    "Gentle stretching and heat may ease it.",
+    "Change position often.",
+    "Ask a pharmacist about pain relief options."
+   ],
+   "emergency_signs": [
+    "Numbness around the genitals or buttocks.",
+    "Loss of bladder or bowel control.",
+    "Weakness in the legs or a high fever.",
+    "Back pain after a serious fall or injury."
+   ],
+   "see_doctor_if": [
+    "The pain is severe or getting worse.",
+    "It lasts more than a few weeks.",
+    "It spreads down the leg."
+   ],
+   "symptom_keys": [
+    "back_pain",
+    "severe_back_pain",
+    "lower_back_pain"
+   ]
+  },
+  {
+   "id": "medlineplus-abdominal-pain",
+   "topic": "abdominal pain",
+   "title": "Abdominal pain",
+   "organization": "MedlinePlus (U.S. National Library of Medicine)",
+   "url": "https://medlineplus.gov/abdominalpain.html",
+   "license_note": "MedlinePlus pages are published by the U.S. National Library of Medicine; check the page's reuse notice. This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "stomach pain",
+    "stomach ache",
+    "stomachache",
+    "abdominal pain",
+    "belly pain",
+    "tummy pain",
+    "cramps",
+    "stomach cramps",
+    "bloating"
+   ],
+   "summary": "Abdominal (stomach or belly) pain can be sharp, dull, crampy or constant. It can come from the digestive system or from nearby organs, and where it is felt and how it behaves gives clues to a health professional.",
+   "common_causes": "Common causes include indigestion, gas, constipation, stomach infections, food intolerance, menstrual cramps and muscle strain. Some causes need prompt treatment.",
+   "self_care": "Resting, sipping fluids, eating small bland meals if hungry and avoiding foods that seem to trigger the pain may help mild discomfort. Keep a note of where the pain is and when it happens.",
+   "seek_care": "Get urgent help for severe or sudden belly pain, a hard or rigid belly, pain with fever, repeated vomiting, blood in vomit or stool, or belly pain during pregnancy. See a health professional if pain keeps returning or lasts more than a few days.",
+   "last_checked_by_maintainer": null,
+   "short": "Belly pain can be sharp, dull, crampy or constant.",
+   "home_tips": [
+    "Rest and sip fluids.",
+    "Eat small bland meals if hungry.",
+    "Avoid foods that seem to trigger the pain.",
+    "Note where and when the pain happens."
+   ],
+   "emergency_signs": [
+    "Severe or sudden belly pain, or a hard belly.",
+    "Pain with fever or repeated vomiting.",
+    "Blood in vomit or stool.",
+    "Belly pain during pregnancy."
+   ],
+   "see_doctor_if": [
+    "The pain keeps returning.",
+    "It lasts more than a few days."
+   ],
+   "symptom_keys": [
+    "abdominal_pain",
+    "stomach_pain",
+    "belly_pain",
+    "cramping",
+    "distention_of_abdomen",
+    "swelling_of_stomach",
+    "bloating",
+    "passage_of_gases",
+    "stomach_bleeding"
+   ]
+  },
+  {
+   "id": "medlineplus-heartburn",
+   "topic": "heartburn",
+   "title": "Heartburn",
+   "organization": "MedlinePlus (U.S. National Library of Medicine)",
+   "url": "https://medlineplus.gov/heartburn.html",
+   "license_note": "MedlinePlus pages are published by the U.S. National Library of Medicine; check the page's reuse notice. This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "heartburn",
+    "acid reflux",
+    "acidity",
+    "burning chest",
+    "sour taste",
+    "indigestion",
+    "regurgitation",
+    "burning in throat"
+   ],
+   "summary": "Heartburn is a burning feeling in the chest or throat, often after eating, that happens when stomach acid flows back up toward the throat. It is a symptom of acid reflux.",
+   "common_causes": "Large or fatty meals, lying down soon after eating, being overweight, smoking, alcohol, and some foods and medicines can trigger it.",
+   "self_care": "Eating smaller meals, avoiding trigger foods, not lying down for a few hours after eating, raising the head of the bed, stopping smoking and limiting alcohol may help. A pharmacist can explain over-the-counter options.",
+   "seek_care": "Burning in the chest can have other causes, so get urgent help if it comes with sweating, breathlessness, pain spreading to the arm or jaw, or feeling faint. See a health professional if heartburn happens often, or comes with trouble swallowing, vomiting, weight loss or black stools.",
+   "last_checked_by_maintainer": null,
+   "short": "Heartburn is a burning feeling in the chest or throat, often after eating.",
+   "home_tips": [
+    "Eat smaller meals.",
+    "Avoid foods that trigger it.",
+    "Do not lie down for a few hours after eating.",
+    "Raise the head of the bed.",
+    "Stop smoking and limit alcohol."
+   ],
+   "emergency_signs": [
+    "Burning in the chest with sweating or breathlessness.",
+    "Pain spreading to the arm or jaw.",
+    "Feeling faint."
+   ],
+   "see_doctor_if": [
+    "Heartburn happens often.",
+    "There is trouble swallowing, vomiting or weight loss.",
+    "Stools are black."
+   ],
+   "symptom_keys": [
+    "heartburn",
+    "acidity"
+   ]
+  },
+  {
+   "id": "medlineplus-common-cold",
+   "topic": "common cold",
+   "title": "Common cold",
+   "organization": "MedlinePlus (U.S. National Library of Medicine)",
+   "url": "https://medlineplus.gov/commoncold.html",
+   "license_note": "MedlinePlus pages are published by the U.S. National Library of Medicine; check the page's reuse notice. This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "cold",
+    "common cold",
+    "runny nose",
+    "blocked nose",
+    "stuffy nose",
+    "congestion",
+    "sneezing",
+    "nasal congestion",
+    "sniffles",
+    "catarrh"
+   ],
+   "summary": "The common cold is a viral infection of the nose and throat. Typical symptoms are a runny or blocked nose, sneezing, a sore throat, a mild cough and feeling tired.",
+   "common_causes": "Many different viruses cause colds. They spread through droplets from coughs and sneezes and by touching contaminated surfaces.",
+   "self_care": "Rest, drink plenty of fluids, and use steam or a humidifier for comfort if it helps. Washing hands often and covering coughs reduces spread. Antibiotics do not work on viruses.",
+   "seek_care": "See a health professional if symptoms last more than about ten days, get worse after improving, or come with a high fever, trouble breathing, or severe ear or face pain. Seek advice sooner for babies, older adults and people with long-term conditions.",
+   "last_checked_by_maintainer": null,
+   "short": "The common cold is a mild viral infection of the nose and throat.",
+   "home_tips": [
+    "Rest.",
+    "Drink plenty of fluids.",
+    "Use steam or a humidifier if it helps.",
+    "Wash hands often and cover coughs.",
+    "Antibiotics do not work on colds."
+   ],
+   "emergency_signs": [
+    "Trouble breathing."
+   ],
+   "see_doctor_if": [
+    "Symptoms last more than about ten days.",
+    "Symptoms get worse after improving.",
+    "There is a high fever or severe ear or face pain.",
+    "Babies, older adults and people with long-term conditions need advice sooner."
+   ],
+   "symptom_keys": []
+  },
+  {
+   "id": "medlineplus-rashes",
+   "topic": "rash",
+   "title": "Rashes",
+   "organization": "MedlinePlus (U.S. National Library of Medicine)",
+   "url": "https://medlineplus.gov/rashes.html",
+   "license_note": "MedlinePlus pages are published by the U.S. National Library of Medicine; check the page's reuse notice. This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "rash",
+    "skin rash",
+    "itchy skin",
+    "itching",
+    "hives",
+    "red spots",
+    "skin irritation",
+    "bumps on skin",
+    "blisters"
+   ],
+   "summary": "A rash is a change in the color, feel or texture of the skin. It may be itchy, red, bumpy, dry, scaly or blistered, and can affect a small area or the whole body.",
+   "common_causes": "Causes include allergies, skin irritants, heat, infections, insect bites and long-term skin conditions. A rash can also appear alongside a viral illness.",
+   "self_care": "Avoid scratching, keep the area clean and dry, avoid known irritants, and wear loose clothing. A pharmacist can suggest suitable over-the-counter skin products.",
+   "seek_care": "Get urgent help for a rash with trouble breathing, swelling of the face or tongue, a fever with a rash that does not fade when pressed, or a rapidly spreading rash. See a health professional if a rash is painful, blistering, spreading, lasts more than a few days, or appears after starting a new medicine.",
+   "last_checked_by_maintainer": null,
+   "short": "A rash is a change in the color, feel or texture of the skin.",
+   "home_tips": [
+    "Avoid scratching.",
+    "Keep the area clean and dry.",
+    "Avoid known irritants.",
+    "Wear loose clothing.",
+    "Ask a pharmacist about suitable skin products."
+   ],
+   "emergency_signs": [
+    "A rash with trouble breathing.",
+    "Swelling of the face or tongue.",
+    "Fever with a rash that does not fade when pressed.",
+    "A rapidly spreading rash."
+   ],
+   "see_doctor_if": [
+    "The rash is painful, blistering or spreading.",
+    "It lasts more than a few days.",
+    "It appears after starting a new medicine."
+   ],
+   "symptom_keys": [
+    "rash",
+    "itching",
+    "skin_rash",
+    "nodal_skin_eruptions",
+    "red_spots_over_body",
+    "dischromic_patches",
+    "skin_peeling",
+    "blister",
+    "red_patches",
+    "skin_inflammation",
+    "dry_skin",
+    "pus_filled_pimples",
+    "blackheads",
+    "bumps_on_face",
+    "yellow_crust_ooze",
+    "red_sore_around_nose",
+    "facial_redness",
+    "bull_eye_rash"
+   ]
+  },
+  {
+   "id": "nhs-shortness-of-breath",
+   "topic": "shortness of breath",
+   "title": "Shortness of breath",
+   "organization": "NHS (National Health Service, England)",
+   "url": "https://www.nhs.uk/conditions/shortness-of-breath/",
+   "license_note": "NHS website content is published under the Open Government Licence v3.0 (check the page's reuse notice). This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "shortness of breath",
+    "breathless",
+    "breathlessness",
+    "out of breath",
+    "difficulty breathing",
+    "cannot breathe",
+    "wheezing",
+    "tight breathing"
+   ],
+   "summary": "Breathlessness is feeling short of breath or unable to get enough air. It can happen after exertion in healthy people, but sudden or unexpected breathlessness needs attention.",
+   "common_causes": "Causes include anxiety, infections, asthma, other lung conditions, heart conditions, anemia and being unfit. Some causes are serious.",
+   "self_care": "Sitting upright, slowing the breathing and staying as calm as possible may help while you seek advice. Slow breathing through pursed lips helps some people. Self-care is not enough if breathing is difficult.",
+   "seek_care": "Call emergency services for severe breathlessness, breathlessness at rest, blue lips, chest pain, confusion or fainting. See a health professional promptly for any new, unexplained or worsening breathlessness.",
+   "last_checked_by_maintainer": null,
+   "short": "Breathlessness is feeling short of breath or unable to get enough air.",
+   "home_tips": [
+    "Sit upright and stay as calm as possible while getting advice.",
+    "Slow breathing through pursed lips helps some people."
+   ],
+   "emergency_signs": [
+    "Severe breathlessness or breathlessness at rest.",
+    "Blue lips or chest pain.",
+    "Confusion or fainting."
+   ],
+   "see_doctor_if": [
+    "Any new, unexplained or worsening breathlessness."
+   ],
+   "symptom_keys": [
+    "shortness_of_breath",
+    "breathlessness",
+    "wheezing"
+   ]
+  },
+  {
+   "id": "medlineplus-chest-pain",
+   "topic": "chest pain",
+   "title": "Chest pain",
+   "organization": "MedlinePlus (U.S. National Library of Medicine)",
+   "url": "https://medlineplus.gov/chestpain.html",
+   "license_note": "MedlinePlus pages are published by the U.S. National Library of Medicine; check the page's reuse notice. This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "chest pain",
+    "chest pressure",
+    "chest tightness",
+    "pain in chest",
+    "tight chest",
+    "chest discomfort"
+   ],
+   "summary": "Chest pain has many causes, from muscle strain and indigestion to problems with the heart or lungs. It can feel like pressure, squeezing, burning or sharp pain.",
+   "common_causes": "Causes include heart and lung problems, muscle or rib injury, acid reflux, anxiety and infections. The type of pain alone does not always show the cause.",
+   "self_care": "",
+   "seek_care": "Chest pain with pressure or squeezing, pain spreading to the arm, jaw or back, sweating, breathlessness, nausea or faintness needs emergency care. Call emergency services rather than driving yourself. Any new or unexplained chest pain should be assessed by a health professional.",
+   "last_checked_by_maintainer": null,
+   "short": "Chest pain has many causes, and some of them are serious.",
+   "home_tips": [],
+   "emergency_signs": [
+    "Chest pressure or squeezing.",
+    "Pain spreading to the arm, jaw or back.",
+    "Sweating, breathlessness, nausea or faintness.",
+    "Call emergency services rather than driving yourself."
+   ],
+   "see_doctor_if": [
+    "Any new or unexplained chest pain."
+   ],
+   "symptom_keys": [
+    "chest_pain",
+    "chest_tightness"
+   ]
+  },
+  {
+   "id": "medlineplus-heart-attack",
+   "topic": "heart attack warning signs",
+   "title": "Heart attack (warning signs)",
+   "organization": "MedlinePlus (U.S. National Library of Medicine)",
+   "url": "https://medlineplus.gov/heartattack.html",
+   "license_note": "MedlinePlus pages are published by the U.S. National Library of Medicine; check the page's reuse notice. This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "heart attack",
+    "warning signs",
+    "arm pain",
+    "jaw pain",
+    "cold sweat",
+    "crushing chest"
+   ],
+   "summary": "Common warning signs of a heart attack include chest pressure or pain, pain spreading to the arm, shoulder, neck, jaw or back, shortness of breath, cold sweat, nausea and light-headedness. Symptoms differ between people and can be milder in some, including women and older adults.",
+   "common_causes": "",
+   "self_care": "",
+   "seek_care": "Call emergency services immediately if these signs appear. Do not wait to see if they pass and do not drive yourself.",
+   "last_checked_by_maintainer": null,
+   "short": "Heart attack warning signs include chest pressure, pain spreading to the arm or jaw, breathlessness and cold sweat.",
+   "home_tips": [],
+   "emergency_signs": [
+    "Call emergency services immediately if these signs appear.",
+    "Do not wait to see if they pass and do not drive yourself."
+   ],
+   "see_doctor_if": [],
+   "symptom_keys": [
+    "heart_attack_pain",
+    "left_arm_pain"
+   ]
+  },
+  {
+   "id": "medlineplus-stroke",
+   "topic": "stroke warning signs",
+   "title": "Stroke (warning signs)",
+   "organization": "MedlinePlus (U.S. National Library of Medicine)",
+   "url": "https://medlineplus.gov/stroke.html",
+   "license_note": "MedlinePlus pages are published by the U.S. National Library of Medicine; check the page's reuse notice. This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "stroke",
+    "face drooping",
+    "slurred speech",
+    "arm weakness",
+    "one sided weakness",
+    "sudden numbness",
+    "sudden confusion"
+   ],
+   "summary": "Common warning signs of stroke include sudden weakness or numbness of the face, arm or leg (especially on one side), sudden confusion, trouble speaking or understanding, trouble seeing, trouble walking, dizziness and a sudden severe headache.",
+   "common_causes": "",
+   "self_care": "",
+   "seek_care": "Call emergency services immediately if these signs appear, even if they seem to pass. Note the time the symptoms started.",
+   "last_checked_by_maintainer": null,
+   "short": "Stroke warning signs include sudden weakness or numbness on one side, confusion and trouble speaking.",
+   "home_tips": [],
+   "emergency_signs": [
+    "Call emergency services immediately if these signs appear.",
+    "Note the time the symptoms started."
+   ],
+   "see_doctor_if": [],
+   "symptom_keys": [
+    "slurred_speech",
+    "facial_drooping",
+    "sudden_weakness",
+    "weakness_of_one_body_side"
+   ]
+  },
+  {
+   "id": "nhs-insomnia",
+   "topic": "insomnia",
+   "title": "Insomnia",
+   "organization": "NHS (National Health Service, England)",
+   "url": "https://www.nhs.uk/conditions/insomnia/",
+   "license_note": "NHS website content is published under the Open Government Licence v3.0 (check the page's reuse notice). This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "insomnia",
+    "cannot sleep",
+    "can't sleep",
+    "trouble sleeping",
+    "poor sleep",
+    "waking at night",
+    "sleep problems",
+    "sleepless"
+   ],
+   "summary": "Insomnia means having trouble falling asleep, staying asleep or waking too early, often leading to tiredness during the day. Many people have short spells of poor sleep.",
+   "common_causes": "Common causes include stress, anxiety, an irregular routine, noise, caffeine, alcohol, some medicines and health conditions.",
+   "self_care": "Keeping regular sleep and wake times, a dark, quiet and cool bedroom, avoiding caffeine and large meals late in the day, limiting screens before bed and getting daylight and physical activity can help. If unable to sleep after a while, getting up and doing something relaxing may help.",
+   "seek_care": "See a health professional if sleep problems last more than a few weeks, affect daytime functioning or mood, come with loud snoring and pauses in breathing, or if you rely on alcohol to sleep.",
+   "last_checked_by_maintainer": null,
+   "short": "Insomnia means trouble falling asleep, staying asleep or waking too early.",
+   "home_tips": [
+    "Keep regular sleep and wake times.",
+    "Keep the bedroom dark, quiet and cool.",
+    "Avoid caffeine and large meals late in the day.",
+    "Limit screens before bed.",
+    "Get daylight and physical activity."
+   ],
+   "emergency_signs": [],
+   "see_doctor_if": [
+    "Sleep problems last more than a few weeks.",
+    "They affect daytime functioning or mood.",
+    "There is loud snoring with pauses in breathing."
+   ],
+   "symptom_keys": [
+    "insomnia",
+    "sleep_problems"
+   ]
+  },
+  {
+   "id": "medlineplus-constipation",
+   "topic": "constipation",
+   "title": "Constipation",
+   "organization": "MedlinePlus (U.S. National Library of Medicine)",
+   "url": "https://medlineplus.gov/constipation.html",
+   "license_note": "MedlinePlus pages are published by the U.S. National Library of Medicine; check the page's reuse notice. This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "constipation",
+    "constipated",
+    "hard stools",
+    "cannot poop",
+    "difficulty passing stool",
+    "straining"
+   ],
+   "summary": "Constipation means passing stools less often than usual, or stools that are hard, dry or difficult to pass. What is normal differs between people.",
+   "common_causes": "Common causes include low fiber intake, not drinking enough fluids, low physical activity, ignoring the urge to go, some medicines, pregnancy and travel.",
+   "self_care": "Eating more fiber-rich foods such as fruit, vegetables and whole grains, drinking enough fluids, being physically active and responding promptly to the urge to go can help. A pharmacist can advise on other options.",
+   "seek_care": "Get urgent help for constipation with severe belly pain, vomiting, a swollen belly or blood in the stool. See a health professional if it lasts more than a few weeks, alternates with diarrhea, or comes with unexplained weight loss.",
+   "last_checked_by_maintainer": null,
+   "short": "Constipation means passing stools less often than usual, or stools that are hard and difficult to pass.",
+   "home_tips": [
+    "Eat more fiber-rich foods such as fruit, vegetables and whole grains.",
+    "Drink enough fluids.",
+    "Stay physically active.",
+    "Go promptly when the urge comes."
+   ],
+   "emergency_signs": [
+    "Severe belly pain or vomiting.",
+    "A swollen belly or blood in the stool."
+   ],
+   "see_doctor_if": [
+    "It lasts more than a few weeks.",
+    "It alternates with diarrhea.",
+    "There is unexplained weight loss."
+   ],
+   "symptom_keys": [
+    "constipation"
+   ]
+  },
+  {
+   "id": "nhs-common-cold",
+   "topic": "common cold",
+   "title": "Common cold",
+   "organization": "NHS (National Health Service, England)",
+   "url": "https://www.nhs.uk/conditions/common-cold/",
+   "license_note": "NHS website content is published under the Open Government Licence; check the page's reuse notice. This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "cold",
+    "common cold",
+    "colds",
+    "have a cold",
+    "caught a cold",
+    "honey and lemon"
+   ],
+   "summary": "A cold is a mild infection of the nose and throat that is usually treated at home. The main symptoms are a blocked or runny nose, a sore throat and a cough.",
+   "common_causes": "Colds are spread by germs from coughs and sneezes, which can live on hands and surfaces.",
+   "self_care": "Rest, drink plenty of fluids to avoid dehydration, and have a hot lemon and honey drink to soothe a sore throat. Gargling with warm salty water can also soothe a sore throat, but this is not suitable for children. Wash hands often and use tissues when coughing or sneezing.",
+   "seek_care": "See a pharmacist or doctor if symptoms last more than three weeks, if you have a high temperature that does not come down, or if you feel very unwell. Get urgent help for trouble breathing or chest pain.",
+   "short": "A cold is a mild infection of the nose and throat that is usually treated at home.",
+   "home_tips": [
+    "Get plenty of rest.",
+    "Drink lots of fluids to avoid dehydration.",
+    "Have a hot lemon and honey drink to soothe a sore throat or cough.",
+    "Never give honey to babies under 12 months old.",
+    "Gargle with warm salty water for a sore throat (not for children).",
+    "Wash hands often and use tissues when coughing or sneezing."
+   ],
+   "emergency_signs": [
+    "Trouble breathing or chest pain."
+   ],
+   "see_doctor_if": [
+    "Symptoms last more than three weeks.",
+    "A high temperature does not come down.",
+    "Feeling very unwell or much worse."
+   ],
+   "last_checked_by_maintainer": null,
+   "symptom_keys": [
+    "common_cold",
+    "runny_nose",
+    "continuous_sneezing",
+    "congestion",
+    "nasal_congestion",
+    "post_nasal_drip",
+    "thick_nasal_discharge",
+    "sinus_pressure",
+    "loss_of_smell"
+   ]
+  },
+  {
+   "id": "nhs-earache",
+   "topic": "ear pain",
+   "title": "Earache",
+   "organization": "NHS (National Health Service, England)",
+   "url": "https://www.nhs.uk/symptoms/earache/",
+   "license_note": "NHS website content is published under the Open Government Licence; check the page's reuse notice. This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "ear pain",
+    "earache",
+    "ear ache",
+    "ear",
+    "ears",
+    "pain in ear"
+   ],
+   "symptom_keys": [
+    "ear_pain",
+    "hearing_loss",
+    "ear_discharge"
+   ],
+   "summary": "Earache is pain in or around the ear. It is common and is often caused by an infection, earwax or a sore throat.",
+   "common_causes": "Earache can come from an ear infection, earwax, a sore throat or a problem with the jaw or teeth.",
+   "self_care": "Place a warm or cold flannel on the ear. Do not put cotton buds or other objects in the ear and do not let water get inside it. A pharmacist can say what can help.",
+   "seek_care": "See a doctor if earache lasts more than three days or keeps coming back. Get an urgent appointment if you feel generally unwell, have a very high temperature, or notice swelling around the ear.",
+   "short": "Earache is pain in or around the ear, and it is common in both children and adults.",
+   "home_tips": [
+    "Place a warm or cold flannel on the ear.",
+    "Do not put cotton buds or other objects in the ear.",
+    "Do not let water get inside the ear.",
+    "Ask a pharmacist what can help, such as ear drops."
+   ],
+   "emergency_signs": [
+    "Swelling around the ear.",
+    "A very high temperature, or feeling hot and shivery.",
+    "Feeling generally unwell with the earache."
+   ],
+   "see_doctor_if": [
+    "Earache lasts more than three days.",
+    "Earache keeps coming back.",
+    "There is hearing loss or fluid coming from the ear.",
+    "A baby or young child has earache."
+   ],
+   "last_checked_by_maintainer": null
+  },
+  {
+   "id": "nhs-red-eye",
+   "topic": "red or irritated eye",
+   "title": "Red eye",
+   "organization": "NHS (National Health Service, England)",
+   "url": "https://www.nhs.uk/symptoms/red-eye",
+   "license_note": "NHS website content is published under the Open Government Licence; check the page's reuse notice. This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "eye",
+    "eyes",
+    "eye irritation",
+    "irritated eyes",
+    "red eye",
+    "sore eyes",
+    "itchy eyes",
+    "watery eyes",
+    "gritty eyes",
+    "pink eye",
+    "conjunctivitis",
+    "red eyes"
+   ],
+   "symptom_keys": [
+    "eye_irritation",
+    "redness_of_eyes",
+    "eye_redness",
+    "eye_discharge",
+    "itchy_eyes",
+    "pink_eye",
+    "burning_eyes",
+    "sandy_feeling_in_eyes",
+    "watering_from_eyes",
+    "eye_pain",
+    "eyelid_swelling",
+    "tender_eyelid_lump"
+   ],
+   "summary": "A red or irritated eye is often caused by an infection, an allergy or dry eyes, although there are many possible causes.",
+   "common_causes": "Common causes include conjunctivitis, dry eyes, an eyelid problem or something in the eye.",
+   "self_care": "Wash hands often and do not rub the eyes. Do not share towels or pillows. A pharmacist can say what can help.",
+   "seek_care": "See a doctor or optician if a red eye lasts more than a few days or has sticky discharge. Get urgent help if the eye is painful, if sight changes, or if you wear contact lenses.",
+   "short": "A red or irritated eye is often caused by an infection, an allergy or dry eyes.",
+   "home_tips": [
+    "Wash hands often, especially after touching the eyes.",
+    "Do not rub the eyes.",
+    "Do not share towels, face cloths or pillows.",
+    "Do not wear contact lenses until the eyes feel better.",
+    "Ask a pharmacist what can help, such as eye drops."
+   ],
+   "emergency_signs": [
+    "Any change in sight, such as wavy lines, flashing lights or loss of vision.",
+    "A very painful red eye."
+   ],
+   "see_doctor_if": [
+    "The eye is painful as well as red, so get checked today.",
+    "A red eye while wearing contact lenses, so get checked today.",
+    "A red eye lasts more than a few days or has sticky discharge.",
+    "A baby or a child under 2 has a red eye."
+   ],
+   "last_checked_by_maintainer": null
+  },
+  {
+   "id": "nhs-toothache",
+   "topic": "toothache",
+   "title": "Toothache",
+   "organization": "NHS (National Health Service, England)",
+   "url": "https://www.nhs.uk/conditions/toothache/",
+   "license_note": "NHS website content is published under the Open Government Licence; check the page's reuse notice. This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "toothache",
+    "tooth pain",
+    "tooth ache",
+    "teeth",
+    "tooth",
+    "dental pain",
+    "gum pain"
+   ],
+   "symptom_keys": [
+    "toothache"
+   ],
+   "summary": "Toothache is pain in or around a tooth. A dentist can find the cause and treat it.",
+   "common_causes": "Toothache can come from tooth decay, a cracked tooth, gum problems or an infection.",
+   "self_care": "Avoid very hot or cold food and drink, and avoid sugary food. A pharmacist can advise on pain relief while you wait for a dentist.",
+   "seek_care": "See a dentist if toothache lasts more than two days or comes with a high temperature, pain when biting, red gums or a bad taste. Get urgent help for swelling of the face or mouth, or trouble breathing or swallowing.",
+   "short": "Toothache is pain in or around a tooth, and a dentist can find the cause.",
+   "home_tips": [
+    "Avoid very hot or very cold food and drink.",
+    "Avoid sugary food and drink.",
+    "Try not to chew on the sore side.",
+    "Ask a pharmacist about pain relief while waiting for a dentist."
+   ],
+   "emergency_signs": [
+    "Swelling of the face or mouth.",
+    "Trouble breathing or swallowing.",
+    "Bleeding that cannot be controlled."
+   ],
+   "see_doctor_if": [
+    "Toothache lasts more than two days.",
+    "The pain does not ease with pain relief from a pharmacy.",
+    "There is a high temperature, pain when biting, red gums or a bad taste in the mouth."
+   ],
+   "last_checked_by_maintainer": null
+  },
+  {
+   "id": "nhs-knee-pain",
+   "topic": "knee pain",
+   "title": "Knee pain",
+   "organization": "NHS (National Health Service, England)",
+   "url": "https://www.nhs.uk/conditions/knee-pain/",
+   "license_note": "NHS website content is published under the Open Government Licence; check the page's reuse notice. This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "knee pain",
+    "knee",
+    "knees",
+    "sore knee",
+    "pain in knee",
+    "knee swelling"
+   ],
+   "symptom_keys": [
+    "knee_pain"
+   ],
+   "summary": "Knee pain is common and often comes from a sprain, strain or overuse. It often improves with simple care at home.",
+   "common_causes": "Knee pain can come from an injury, overuse or long-term joint wear.",
+   "self_care": "Rest the knee and keep weight off it. Hold an ice pack wrapped in a towel on the knee for up to 20 minutes at a time. A pharmacist can advise on pain relief.",
+   "seek_care": "See a doctor if knee pain does not improve within a few weeks or if the knee locks, painfully clicks or gives way. Get urgent advice if the knee is very painful, cannot take weight, or is hot, red and swollen.",
+   "short": "Knee pain is common and often comes from a sprain, strain or overuse.",
+   "home_tips": [
+    "Rest and put as little weight on the knee as possible.",
+    "Hold an ice pack wrapped in a towel on the knee for up to 20 minutes at a time.",
+    "Raise the knee on a pillow when resting.",
+    "Ask a pharmacist about pain relief options."
+   ],
+   "emergency_signs": [
+    "The knee is very painful or cannot take any weight.",
+    "A hot, red, swollen knee with a high temperature or shivering."
+   ],
+   "see_doctor_if": [
+    "Knee pain does not improve within a few weeks.",
+    "The knee locks, painfully clicks or gives way."
+   ],
+   "last_checked_by_maintainer": null
+  },
+  {
+   "id": "nhs-joint-pain",
+   "topic": "joint pain",
+   "title": "Joint pain",
+   "organization": "NHS (National Health Service, England)",
+   "url": "https://www.nhs.uk/symptoms/joint-pain/",
+   "license_note": "NHS website content is published under the Open Government Licence; check the page's reuse notice. This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "joint pain",
+    "joints",
+    "joint",
+    "sore joints",
+    "stiff joints",
+    "arthritis pain",
+    "pain in joints"
+   ],
+   "symptom_keys": [
+    "joint_pain",
+    "hip_joint_pain",
+    "swelling_joints",
+    "severe_joint_pain",
+    "redness_joint",
+    "warmth_in_joint",
+    "movement_stiffness",
+    "stiffness",
+    "restriction_of_movement",
+    "big_toe_pain",
+    "wrist_pain"
+   ],
+   "summary": "Joint pain can come from an injury or from a longer-lasting problem such as arthritis. Sometimes it goes away without treatment.",
+   "common_causes": "Common causes include sprains, strains, overuse and arthritis.",
+   "self_care": "Rest the joint but do not stop moving it completely. Hold an ice pack wrapped in a towel on it for up to 20 minutes at a time. Do not carry anything heavy.",
+   "seek_care": "See a doctor if joint pain stops normal activities, affects sleep, keeps coming back, or has not improved after two weeks of home care. Get urgent advice if the joint is swollen and the skin around it feels hot.",
+   "short": "Joint pain can come from an injury or from a longer-lasting problem such as arthritis.",
+   "home_tips": [
+    "Rest the joint, but do not stop moving it completely.",
+    "Hold an ice pack wrapped in a towel on the joint for up to 20 minutes at a time.",
+    "Do not carry anything heavy.",
+    "Ask a pharmacist or doctor which pain relief is suitable."
+   ],
+   "emergency_signs": [
+    "The joint is swollen and the skin around it feels hot.",
+    "A hot, swollen joint with a high temperature or shivering.",
+    "Tingling or numbness around the joint after an injury."
+   ],
+   "see_doctor_if": [
+    "Joint pain stops normal activities or affects sleep.",
+    "The pain is getting worse or keeps coming back.",
+    "The pain has not improved after two weeks of home care.",
+    "Joints are stiff for more than 30 minutes after waking."
+   ],
+   "last_checked_by_maintainer": null
+  },
+  {
+   "id": "nhs-muscle-strain",
+   "topic": "muscle pain or strain",
+   "title": "Sprains and strains",
+   "organization": "NHS (National Health Service, England)",
+   "url": "https://www.nhs.uk/conditions/sprains",
+   "license_note": "NHS website content is published under the Open Government Licence; check the page's reuse notice. This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "muscle pain",
+    "muscle ache",
+    "muscle aches",
+    "body ache",
+    "body pain",
+    "sore muscles",
+    "muscle strain",
+    "pulled muscle",
+    "myalgia",
+    "sprain",
+    "strain"
+   ],
+   "symptom_keys": [
+    "muscle_pain",
+    "leg_pain"
+   ],
+   "summary": "Muscle pain often comes from overuse or a strain, and it usually settles with rest and simple care at home.",
+   "common_causes": "Muscle pain can come from exercise, a pulled muscle, tension or feeling unwell.",
+   "self_care": "For the first couple of days, rest the area, hold an ice pack wrapped in a towel on it, and raise it if swollen. A pharmacist can advise on pain relief.",
+   "seek_care": "Get urgent help if the pain is severe, if the area cannot be moved or take weight, or if there is numbness. See a doctor if the pain does not improve after a few days of home care.",
+   "short": "Muscle pain often comes from overuse or a strain and usually settles with simple care.",
+   "home_tips": [
+    "Rest the muscle and avoid hard activity for a couple of days.",
+    "Hold an ice pack wrapped in a towel on the sore area for up to 20 minutes at a time.",
+    "Raise the area if it is swollen.",
+    "Return to gentle movement once the worst pain settles.",
+    "Ask a pharmacist about pain relief options."
+   ],
+   "emergency_signs": [
+    "Severe pain, or being unable to move the area or put weight on it.",
+    "Numbness or tingling.",
+    "A limb that looks misshapen."
+   ],
+   "see_doctor_if": [
+    "Pain does not improve after a few days of home care.",
+    "Pain keeps coming back.",
+    "The area becomes red, hot or more swollen."
+   ],
+   "last_checked_by_maintainer": null
+  },
+  {
+   "id": "medlineplus-anxiety",
+   "topic": "anxiety",
+   "title": "Anxiety",
+   "organization": "MedlinePlus (U.S. National Library of Medicine)",
+   "url": "https://medlineplus.gov/anxiety.html",
+   "license_note": "MedlinePlus text is public domain unless marked otherwise; check the page. This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "anxiety",
+    "anxious",
+    "worry",
+    "worried",
+    "panic",
+    "panic attack",
+    "nervous",
+    "stress",
+    "stressed"
+   ],
+   "symptom_keys": [
+    "anxiety"
+   ],
+   "summary": "Anxiety is a feeling of worry, fear or unease. It is a normal part of life at times, but it can become a problem when it is strong or lasts a long time.",
+   "common_causes": "Anxiety can be linked to stress, life events, health worries, caffeine or other conditions.",
+   "self_care": "Slow breathing, regular activity, regular sleep and talking to someone you trust can help. Limit caffeine and alcohol.",
+   "seek_care": "See a doctor or mental health professional if worry is hard to control, lasts for weeks, or affects sleep, work or relationships. Seek urgent help for thoughts of harming yourself.",
+   "short": "Anxiety is a feeling of worry, fear or unease, and it is a normal part of life at times.",
+   "home_tips": [
+    "Breathe slowly and deeply for a few minutes.",
+    "Be active regularly, such as with a walk.",
+    "Limit caffeine and alcohol.",
+    "Keep regular sleep times.",
+    "Talk to someone you trust about the worry."
+   ],
+   "emergency_signs": [
+    "Thoughts of harming yourself or ending your life.",
+    "Chest pain or trouble breathing that does not settle."
+   ],
+   "see_doctor_if": [
+    "Worry is hard to control or lasts for weeks.",
+    "It affects sleep, work or relationships.",
+    "Panic attacks keep happening."
+   ],
+   "last_checked_by_maintainer": null
+  },
+  {
+   "id": "nhs-low-mood",
+   "topic": "low mood",
+   "title": "Low mood and depression",
+   "organization": "NHS (National Health Service, England)",
+   "url": "https://www.nhs.uk/conditions/stress-anxiety-depression/low-mood-and-depression/",
+   "license_note": "NHS website content is published under the Open Government Licence; check the page's reuse notice. This entry is a short paraphrase with a link, not a copy.",
+   "content_basis": "project_paraphrase_unverified",
+   "keywords": [
+    "low mood",
+    "feeling low",
+    "feeling down",
+    "sad",
+    "sadness",
+    "depressed",
+    "down",
+    "unhappy",
+    "no motivation"
+   ],
+   "symptom_keys": [
+    "low_mood",
+    "depression"
+   ],
+   "summary": "A low mood can make a person feel sad, anxious, tired or unable to sleep. It often gets better after a few days or weeks.",
+   "common_causes": "Low mood can follow stress, loss, poor sleep, illness or life changes.",
+   "self_care": "Talk to someone you trust, keep a regular routine, get outside and be active. Try not to use alcohol, cigarettes or drugs to relieve a low mood.",
+   "seek_care": "See a doctor if low mood has lasted more than two weeks, if you are struggling to cope, or if things you try yourself are not helping. Get urgent help for thoughts of harming yourself.",
+   "short": "A low mood can bring sadness, tiredness or trouble sleeping, and it often gets better after a few days or weeks.",
+   "home_tips": [
+    "Talk to someone you trust about how you feel.",
+    "Keep a regular routine for sleep and meals.",
+    "Get outside and be active, even with a short walk.",
+    "Do small things you used to enjoy.",
+    "Try not to use alcohol, cigarettes or drugs to relieve a low mood."
+   ],
+   "emergency_signs": [
+    "Thoughts of harming yourself or ending your life.",
+    "Feeling unable to keep yourself safe.",
+    "Call your local emergency number or a crisis helpline right away."
+   ],
+   "see_doctor_if": [
+    "Low mood has lasted more than two weeks.",
+    "It is hard to cope day to day.",
+    "Things you try yourself are not helping."
+   ],
+   "last_checked_by_maintainer": null
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{% extends "shell.html" %}
+{% block title %}Evaluation{% endblock %}
+{% block content %}
+<main class="page" id="main">
+  <h1>Engineering evaluation</h1>
+  <p class="lede">These numbers describe how the software behaves on small test sets written by the developers. They are not clinical accuracy, and they are not a validation of any medical decision.</p>
+  <div id="eval"><p>Loading…</p></div>
+</main>
+{% endblock %}
+{% block pagejs %}<script src="{{ url_for('static', filename='js/evaluation.js') }}"></script>{% endblock %}

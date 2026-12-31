@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block title %}{{ 'Create account' if mode == 'register' else 'Sign in' }}{% endblock %}
+{% block bodyclass %}landing{% endblock %}
+{% block basecss %}<link rel="stylesheet" href="{{ url_for('static', filename='css/core.css') }}">{% endblock %}
+{% block head %}<link rel="stylesheet" href="{{ url_for('static', filename='css/landing.css') }}">{% endblock %}
+{% block body %}
+<canvas id="ecg" aria-hidden="true"></canvas>
+<div class="veil" aria-hidden="true"></div>
+
+<main class="land" id="main">
+  <section class="intro" aria-label="About Nalam">
+    <a class="logo" href="{{ url_for('main.home') }}" aria-label="Nalam – home">
+      <img src="{{ url_for('static', filename='img/logo-mark.svg') }}" alt="" width="44" height="44">
+      <span><b>Nalam</b><small>HealthAgent AI</small></span>
+    </a>
+    <h1>Tell our robot what’s wrong.<br>Get a clear health note.</h1>
+    <ul class="points">
+      <li>A friendly robot asks a few simple questions.</li>
+      <li>Warning signs are checked first.</li>
+      <li>Every answer comes with its sources.</li>
+    </ul>
+    <p class="fine">General information only. No diagnosis, no medicines. In an emergency, call your local emergency number.</p>
+  </section>
+
+  <section class="glass" aria-label="Account">
+    <div class="tabs" role="tablist">
+      <a href="{{ url_for('auth.login') }}" data-tab="login" role="tab" {% if mode == 'login' %}aria-selected="true"{% else %}aria-selected="false"{% endif %}>Sign in</a>
+      {% if config['ALLOW_REGISTRATION'] %}
+      <a href="{{ url_for('auth.register') }}" data-tab="register" role="tab" {% if mode == 'register' %}aria-selected="true"{% else %}aria-selected="false"{% endif %}>Create account</a>
+      {% endif %}
+    </div>
+    {% with msgs = get_flashed_messages(with_categories=true) %}{% for cat, m in msgs %}<div class="flash" role="alert">{{ m }}</div>{% endfor %}{% endwith %}
+
+    <form method="post" action="{{ url_for('auth.login') }}" id="form-login" data-form="login" novalidate {% if mode != 'login' %}hidden{% endif %}>
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <div class="field"><label for="l-email">Email</label><input id="l-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="l-pass">Password</label><input id="l-pass" name="password" type="password" autocomplete="current-password" required></div>
+      <button class="go" type="submit">Sign in</button>
+    </form>
+
+    {% if config['ALLOW_REGISTRATION'] %}
+    <form method="post" action="{{ url_for('auth.register') }}" id="form-register" data-form="register" novalidate {% if mode != 'register' %}hidden{% endif %}>
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <div class="field"><label for="r-email">Email</label><input id="r-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="r-pass">Password <span class="hintx">(8+ characters)</span></label><input id="r-pass" name="password" type="password" autocomplete="new-password" minlength="8" required></div>
+      <label class="check"><input type="checkbox" name="consent" value="1" required>
+        <span>I understand this gives general health information only, not a diagnosis, and that only my email and a password hash are stored.</span></label>
+      <button class="go" type="submit">Create account</button>
+    </form>
+    {% endif %}
+  </section>
+</main>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/ecg.js') }}"></script>
+<script src="{{ url_for('static', filename='js/landing.js') }}"></script>
+{% endblock %}

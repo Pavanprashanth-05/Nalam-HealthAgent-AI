@@ -1,0 +1,48 @@
+/* Landing page: black stage, moving green ECG line, glass sign-in box */
+body.landing{background:#020605;color:#E6F5EE;min-height:100vh;overflow-x:hidden}
+#ecg{position:fixed;inset:0;width:100%;height:100%;display:block;z-index:0}
+.veil{position:fixed;inset:0;z-index:1;pointer-events:none;
+  background:
+   radial-gradient(900px 520px at 25% 45%,rgba(2,6,5,.55),rgba(2,6,5,0) 70%),
+   radial-gradient(120% 90% at 50% 50%,rgba(2,6,5,0) 55%,rgba(2,6,5,.85) 100%),
+   linear-gradient(rgba(43,255,136,.045) 1px,transparent 1px) 0 0/44px 44px,
+   linear-gradient(90deg,rgba(43,255,136,.045) 1px,transparent 1px) 0 0/44px 44px}
+.land{position:relative;z-index:2;min-height:100vh;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(320px,440px);gap:clamp(24px,6vw,96px);align-items:center;padding:clamp(24px,5vw,72px)}
+.logo{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:#fff;margin-bottom:clamp(28px,6vh,64px)}
+.logo b{display:block;font:700 1.6rem/1 var(--display);letter-spacing:-.03em}
+.logo small{display:block;color:#9DB8AB;font-size:.8rem;margin-top:3px}
+.intro h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1.03;letter-spacing:-.04em;color:#fff;max-width:16ch;text-shadow:0 0 40px rgba(43,255,136,.18)}
+.points{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-direction:column;gap:12px;font-size:1.08rem;color:#CFE6DB}
+.points li{display:flex;align-items:center;gap:14px}
+.points li::before{content:"";flex:none;width:34px;height:14px;background:
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 14'%3E%3Cpath d='M0 7h9l3-6 4 12 3-6h15' fill='none' stroke='%232BFF88' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.fine{margin:34px 0 0;color:#8BA89A;font-size:.88rem;max-width:46ch}
+
+.glass{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.17);border-radius:24px;padding:26px;
+  -webkit-backdrop-filter:blur(22px) saturate(140%);backdrop-filter:blur(22px) saturate(140%);
+  box-shadow:0 30px 90px rgba(0,0,0,.65),inset 0 1px 0 rgba(255,255,255,.12);display:flex;flex-direction:column;gap:16px}
+.tabs{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;background:rgba(0,0,0,.35);border-radius:999px;padding:4px}
+.tabs a{text-align:center;padding:9px 12px;border-radius:999px;color:#B9D3C6;text-decoration:none;font-weight:600}
+.tabs a[aria-selected="true"]{background:#2BFF88;color:#031009}
+.tabs a:not([aria-selected="true"]):hover{color:#fff}
+.glass form{display:flex;flex-direction:column;gap:14px}
+.glass form[hidden]{display:none}
+.glass label{font-weight:600;font-size:.92rem;color:#E6F5EE}
+.hintx{font-weight:400;color:#8BA89A}
+.glass input[type=email],.glass input[type=password]{background:rgba(0,0,0,.4);border:1.5px solid rgba(255,255,255,.22);color:#fff;border-radius:12px;padding:12px 14px}
+.glass input::placeholder{color:#7E9A8D}
+.glass input:focus{border-color:#2BFF88;outline:3px solid rgba(43,255,136,.25)}
+.glass .check{color:#B9D3C6;font-size:.86rem}
+.glass .check input{accent-color:#2BFF88}
+.go{border:0;border-radius:999px;padding:13px 18px;font-weight:700;font-size:1rem;background:#2BFF88;color:#031009;box-shadow:0 0 0 0 rgba(43,255,136,.5);transition:box-shadow .25s,transform .1s}
+.go:hover{box-shadow:0 0 28px 2px rgba(43,255,136,.45)} .go:active{transform:scale(.98)}
+.glass .flash{background:rgba(255,80,60,.14);border-color:rgba(255,120,100,.5);color:#FFD2CB}
+.land a:focus-visible,.land button:focus-visible{outline:3px solid #2BFF88;outline-offset:3px}
+@media (max-width:860px){.land{grid-template-columns:1fr;align-content:center;padding-top:32px}.intro h1{max-width:none}.logo{margin-bottom:24px}}
+@media (prefers-reduced-motion:reduce){.go{transition:none}}
+
+/* form basics (this page does not load app.css) */
+.field{display:flex;flex-direction:column;gap:6px}
+.check{display:flex;gap:10px;align-items:flex-start}.check input{margin-top:4px;width:18px;height:18px}
+.glass input[type=email],.glass input[type=password]{font:inherit;width:100%}
+.flash{padding:10px 14px;border-radius:10px;border:1px solid;font-size:.94rem}
